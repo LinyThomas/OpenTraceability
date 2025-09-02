@@ -1,0 +1,78 @@
+{
+  "@context": [
+    "https://gs1.github.io/EPCIS/epcis-context.jsonld",
+    {
+      "gdst": "https://traceability-dialogue.org/gdst/ontology/"
+    }
+  ],
+  "type": "EPCISDocument",
+  "schemaVersion": "2.0",
+  "creationDate": "2025-08-10T12:00:00Z",
+  "epcisBody": {
+    "eventList": [
+
+      {
+        "type": "ObjectEvent",
+        "eventTime": "2025-08-01T09:00:00Z",
+        "eventTimeZoneOffset": "+00:00",
+        "action": "ADD",
+        "bizStep": "urn:epcglobal:cbv:bizstep:commissioning",
+        "disposition": "urn:epcglobal:cbv:disp:in_progress",
+        "epcList": [
+          "urn:epc:id:sgtin:0614141.107346.2019"
+        ],
+        "readPoint": {
+          "id": "urn:epc:id:sgln:0614141.12345.0"
+        },
+        "bizLocation": {
+          "id": "urn:epc:id:sgln:0614141.98765.0"
+        },
+        "ilmd": {
+          "gdst:proteinSource": "Fishmeal"
+        }
+      },
+
+      {
+        "type": "ObjectEvent",
+        "eventTime": "2025-08-02T10:00:00Z",
+        "eventTimeZoneOffset": "+00:00",
+        "action": "ADD",
+        "bizStep": "urn:gdst:bizStep:hatching",
+        "disposition": "urn:epcglobal:cbv:disp:active",
+        "epcList": [
+          "urn:epc:id:sgtin:0614141.107346.2019"
+        ],
+        "readPoint": {
+          "id": "urn:epc:id:sgln:0614141.22222.0"
+        },
+        "bizLocation": {
+          "id": "urn:epc:id:sgln:0614141.33333.0"
+        }
+      },
+
+      {
+        "type": "TransformationEvent",
+        "eventTime": "2025-08-05T15:00:00Z",
+        "eventTimeZoneOffset": "+00:00",
+        "bizStep": "urn:gdst:bizStep:farmHarvest",
+        "disposition": "urn:epcglobal:cbv:disp:active",
+        "inputEPCList": [
+          "urn:epc:id:sgtin:0614141.107346.2019"
+        ],
+        "outputEPCList": [
+          "urn:epc:id:sgtin:0614141.107346.2020"
+        ],
+        "readPoint": {
+          "id": "urn:epc:id:sgln:0614141.44444.0"
+        },
+        "bizLocation": {
+          "id": "urn:epc:id:sgln:0614141.55555.0"
+        },
+        "ilmd": {
+          "gdst:harvestMethod": "Hand-harvested"
+        }
+      }
+
+    ]
+  }
+}

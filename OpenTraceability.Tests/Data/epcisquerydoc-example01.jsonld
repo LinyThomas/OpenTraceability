@@ -1,0 +1,186 @@
+﻿{
+  "@context": [
+    "https://ref.gs1.org/standards/epcis/epcis-context.jsonld",
+    {
+      "gdst": "https://traceability-dialogue.org/epcis"
+    },
+    {
+      "xsi": "http://www.w3.org/2001/XMLSchema-instance"
+    },
+    {
+      "sbdh": "http://www.unece.org/cefact/namespaces/StandardBusinessDocumentHeader"
+    },
+    {
+      "epcisq": "urn:epcglobal:epcis-query:xsd:1"
+    }
+  ],
+  "type": "EPCISQueryDocument",
+  "creationDate": "2025-08-18T15:32:52.8581334+00:00",
+  "schemaVersion": "2.0",
+  "epcisBody": {
+    "queryResults": {
+      "queryName": "ecf447cc-37e2-4068-b443-8f919993a74b",
+      "subscriptionID": "ecf447cc-37e2-4068-b443-8f919993a74b",
+      "resultsBody": {
+        "eventList": [
+          {
+            "type": "AggregationEvent",
+            "eventTime": "2022-03-01T13:00:00.0000000+00:00",
+            "recordTime": "2023-07-14T14:34:09.0460000+00:00",
+            "eventTimeZoneOffset": "+00:00",
+            "eventID": "urn:uuid:61937b66-84fd-443c-8416-1e95921e7954",
+            "parentID": "urn:epc:id:sscc:0614141.1234567890",
+            "childEPCs": [],
+            "action": "ADD",
+            "bizStep": "packing",
+            "disposition": "active",
+            "bizLocation": {
+              "id": "urn:gdst:wholechain.com:location:loc:fishcompany.portsd"
+            },
+            "childQuantityList": [
+              {
+                "epcClass": "urn:gdst:wholechain.com:product:lot:class:fishcompany.hgtuna.8a25a035",
+                "quantity": 7000,
+                "uom": "KGM"
+              },
+              {
+                "epcClass": "urn:gdst:wholechain.com:product:lot:class:fishcompany.sal-whole.eiwo493",
+                "quantity": 1000,
+                "uom": "KGM"
+              }
+            ],
+            "gdst:productOwner": "urn:gdst:wholechain.com:party:fishcompany.0",
+            "cbvmda:certificationList": {
+              "certification": [
+                {
+                  "gdst:certificationType": "urn:gdst:certType:harvestCoC",
+                  "certificationAgency": "test",
+                  "certificationStandard": "test",
+                  "certificationValue": "test",
+                  "certificationIdentification": "test"
+                }
+              ]
+            },
+            "cbvmda:informationProvider": "urn:gdst:wholechain.com:party:fishcompany.0"
+          },
+          {
+            "type": "ObjectEvent",
+            "eventTime": "2022-03-01T14:00:00.0000000+00:00",
+            "recordTime": "2023-07-14T14:34:14.0050000+00:00",
+            "eventTimeZoneOffset": "+00:00",
+            "eventID": "urn:uuid:6517dc3a-4db3-4c6a-bbcb-5f956e8d4b50",
+            "epcList": [
+              "urn:epc:id:sscc:0614141.1234567890"
+            ],
+            "action": "OBSERVE",
+            "bizStep": "shipping",
+            "disposition": "active",
+            "bizLocation": {
+              "id": "urn:gdst:wholechain.com:location:loc:fishcompany.portsd"
+            },
+            "sourceList": [
+              {
+                "type": "owning_party",
+                "source": "urn:gdst:wholechain.com:party:fishcompany.0"
+              }
+            ],
+            "destinationList": [
+              {
+                "type": "owning_party",
+                "destination": "urn:gdst:wholechain.com:party:processingcompany.0"
+              }
+            ],
+            "gdst:productOwner": "urn:gdst:wholechain.com:party:processingcompany.0",
+            "cbvmda:certificationList": {
+              "certification": [
+                {
+                  "gdst:certificationType": "urn:gdst:certType:harvestCoC",
+                  "certificationAgency": "test",
+                  "certificationStandard": "test",
+                  "certificationValue": "test",
+                  "certificationIdentification": "test"
+                }
+              ]
+            },
+            "cbvmda:informationProvider": "urn:gdst:wholechain.com:party:fishcompany.0"
+          },
+          {
+            "type": "ObjectEvent",
+            "eventTime": "2022-03-01T15:00:00.0000000+00:00",
+            "recordTime": "2023-07-14T14:34:14.5680000+00:00",
+            "eventTimeZoneOffset": "+00:00",
+            "eventID": "urn:uuid:c82e4e9f-3f86-4b9e-8579-dc2d05667491",
+            "epcList": [
+              "urn:epc:id:sscc:0614141.1234567890"
+            ],
+            "action": "OBSERVE",
+            "bizStep": "receiving",
+            "disposition": "active",
+            "bizLocation": {
+              "id": "urn:gdst:wholechain.com:location:loc:processingcompany.plant1"
+            },
+            "sourceList": [
+              {
+                "type": "owning_party",
+                "source": "urn:gdst:wholechain.com:party:fishcompany.0"
+              }
+            ],
+            "destinationList": [
+              {
+                "type": "owning_party",
+                "destination": "urn:gdst:wholechain.com:party:processingcompany.0"
+              }
+            ],
+            "gdst:productOwner": "urn:gdst:wholechain.com:party:processingcompany.0",
+            "cbvmda:certificationList": {
+              "certification": [
+                {
+                  "gdst:certificationType": "urn:gdst:certType:harvestCoC",
+                  "certificationAgency": "test",
+                  "certificationStandard": "test",
+                  "certificationValue": "test",
+                  "certificationIdentification": "test"
+                }
+              ]
+            },
+            "cbvmda:informationProvider": "urn:gdst:wholechain.com:party:processingcompany.0"
+          },
+          {
+            "type": "AggregationEvent",
+            "eventTime": "2022-03-01T16:00:00.0000000+00:00",
+            "recordTime": "2023-07-14T14:34:09.6570000+00:00",
+            "eventTimeZoneOffset": "+00:00",
+            "eventID": "urn:uuid:09e7e037-6666-4014-b91a-59c10ace0f77",
+            "parentID": "urn:epc:id:sscc:0614141.1234567890",
+            "childEPCs": [],
+            "action": "DELETE",
+            "bizStep": "unpacking",
+            "bizLocation": {
+              "id": "urn:gdst:wholechain.com:location:loc:processingcompany.plant1"
+            },
+            "gdst:productOwner": "urn:gdst:wholechain.com:party:importer.1",
+            "cbvmda:certificationList": {
+              "certification": [
+                {
+                  "gdst:certificationType": "urn:gdst:certType:harvestCoC",
+                  "certificationAgency": "test",
+                  "certificationStandard": "test",
+                  "certificationValue": "test",
+                  "certificationIdentification": "test"
+                },
+                {
+                  "gdst:certificationType": "urn:gdst:certType:aggregatorLicense",
+                  "certificationAgency": "test",
+                  "certificationStandard": "test",
+                  "certificationValue": "test",
+                  "certificationIdentification": "test"
+                }
+              ]
+            },
+            "cbvmda:informationProvider": "urn:gdst:wholechain.com:party:importer.1"
+          }
+        ]
+      }
+    }
+  }
+}
